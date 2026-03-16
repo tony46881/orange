@@ -1,0 +1,72 @@
+﻿
+<html>
+<head>
+<style>
+table, th, td {
+border: 0px solid black;
+}
+th, td {
+padding: 15px;
+}
+th {
+text-align : center;
+}
+</style>
+<title>
+Agong Monarchy Land for sale
+3.5 acre with Mt. Kinabalu and Waterfalls view
+</title>
+
+
+</head>
+<body>
+<div align="center">
+
+Location | Anmesty | Development | Price | Contact Us
+
+<h3>BahasaM | Español | Italiano | Français | Deutsche | 中文 | 日本語 | 한국인 | عربي</h3>
+
+<h1>
+
+Welcome to Agong Monarchy Land For Sale<br>
+3.5 acre with Mt. Kinabalu and Waterfalls views
+</h1>
+
+<table>
+<tr>
+<th><img src="land.jpg"><br>Waterfalls Land For Sale</th>
+<th><img src="lady.jpg"><br>Walking Under</th>
+
+</tr>
+
+<p>
+</table>
+
+<table>
+<tr>
+<th><img src="waterfall.jpg"><br>Waterfalls</th>
+<th><img src="agong.jpg"><br>Agong's Land Nearby</th>
+<th><img src="kinabalu.jpg"><br>Mt. Kinabalu</th>
+</tr>
+<tr>
+<td><img src="roadside.jpg"><br>Tepi Jalan / Land at Roadside</td>
+<td><img src="mamut.jpg"><br>Mamut Lake</td>
+<td><img src="water.jpg"><br>Water Treatment Plant (RM63.8 Millions)</td>
+</tr>
+<td><img src="hotel.jpg"><br>Hotels, Homestay Nearby</td>
+<td><img src="airport.jpg"><br>Airport Nearby</td>
+<td><img src="camel.jpg"><br>4X4 Camel Trophy Racing Track</td>
+</tr>
+
+</table>
+
+
+<h1>
++6.0172508991<br>
+Email : dabc46881@gmail.com
+</h1>
+
+Location | Anmesty | Development | Price | Contact Us
+</div>
+</body>
+</html>
